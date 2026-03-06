@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Play Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="game-body">
+<div class="clock-box">
+    <span id="clock"></span>
+</div>
+
+
+<h1 class="title">Start Guessing</h1>
+<div class="container">
+
+
+<div class="card">
+<input type="text" id="guess" placeholder="Enter your guess">
+
+<button onclick="submitGuess()">Submit Guess</button>
+
+<p id="result"></p>
+<div class="attempts-container">
+<span id="attempts">Attempts: 0</span>
+</div>
+<p id="error" style="color:red;"></p>
+
+<script src="script.js"></script>
+</div>
+
+</div>
+<script>
+startGame()
+</script>
+
+</body>
+</html>
